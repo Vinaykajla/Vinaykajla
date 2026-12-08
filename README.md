@@ -1,75 +1,116 @@
-# Hi 👋, I'm Vinay Kumar
+Hi 👋, I'm Vinay Kumar
 
-💻 Associate Consultant (Software Engineer) @Oracle | Java Backend Developer | Spring Boot | Microservices | DSA
-
----
-
-## 🚀 About Me
-
-I'm a Software Engineer at Oracle, working on high-scale banking systems using Java and Spring Framework.
-I have hands-on experience building production-grade backend systems that handle millions of transactions daily.
-
-I enjoy solving complex problems, designing scalable APIs, and debugging real-world production issues.
+💻 Software Development Engineer (SDE 1) @Kotak Mahindra Bank | Java Backend Developer | Spring Boot | Microservices | React | AWS | Kubernetes
 
 ---
 
-## 🛠️ Tech Stack
+🚀 About Me
 
-**Backend:**
+I'm a Software Development Engineer at Kotak Mahindra Bank, working on FYN 2.0, building secure, scalable, and high-performance banking applications.
+
+I have hands-on experience in developing enterprise-grade backend systems using Java, Spring Boot, and Microservices, along with frontend development using React.
+
+My experience includes designing and developing banking solutions, API integrations, application security, cloud-native technologies, performance testing, and production releases.
+
+Previously, I worked on Oracle FLEXCUBE, developing client-specific banking APIs and screens using Core Java, with hands-on exposure to WebLogic and application deployments.
+
+I enjoy solving complex engineering problems, building reliable systems, exploring system architecture, and debugging real-world production issues.
+
+---
+
+🛠️ Tech Stack
+
+Backend:
+
 Java • Spring Boot • Spring Framework • Spring Security • REST APIs • Microservices
 
-**Database:**
+Database:
+
 Oracle DB • PostgreSQL • MySQL • PL/SQL
 
-**Frontend:**
-React • HTML • CSS • Tailwind
+Frontend:
 
-**Tools & Others:**
-Git • Docker • Postman • AWS (Basics) • JUnit
+React • JavaScript • HTML • CSS
 
----
+Cloud & DevOps:
 
-## 💼 Experience
+AWS • Kubernetes • Docker • CI/CD • Application Deployment
 
-### 🏢 Oracle (Associate Consultant - Software Engineer)
+API Management & Security:
 
-📍 Bangalore | Jul 2025 – Present
+Kong API Gateway • Kong Plugins • JWT • API Security • Checkmarx
 
-* Built 10+ custom banking modules for Oracle FLEXCUBE
-* Developed 15+ SOAP/XML web services using Java
-* Resolved 50+ critical production (L3) issues ensuring 99.9% uptime
-* Worked on database performance tuning and query optimization
-* Deployed patches across UAT, Pre-Prod, and Production environments
+Tools & Others:
+
+Git • Maven • Postman • JUnit • Mockito • IntelliJ IDEA
 
 ---
 
-## 🚀 Projects
+💼 Experience
 
-### 🔹 Real-Time Agile Project Management Platform
+🏢 Kotak Mahindra Bank (Software Development Engineer - SDE 1)
 
-* Built using Spring Boot & React
-* Implemented real-time updates using WebSocket
-* Designed 15+ REST APIs
-* Implemented Role-Based Access Control (RBAC)
-* Improved query performance by 40% using indexing
+📍 Bangalore | June 2026 – Present
+
+Project: FYN 2.0
+
+* Developed and enhanced backend services using Java, Spring Boot, and Microservices.
+* Contributed to critical banking modules including Login, Delegation of Authority (DOA), and FYN Notification Service.
+* Worked on React-based frontend development and banking workflows.
+* Contributed to application architecture, service integrations, and secure API development.
+* Worked on Kong API Gateway configurations, plugins, and API-level security.
+* Identified and resolved application security vulnerabilities using Checkmarx.
+* Worked with AWS, Kubernetes, and Docker in cloud-native environments.
+* Participated in performance testing, release activities, and production deployments.
+* Investigated and resolved customer-facing production issues to ensure smooth application operations.
+
+Technologies: Java, Spring Boot, React, Microservices, AWS, Kubernetes, Docker, Kong, Checkmarx.
+
+🏢 Oracle (Associate Consultant - Software Engineer)
+
+📍 Bangalore | July 2025 – May 2026
+
+Project: Oracle FLEXCUBE
+
+* Developed client-specific banking APIs and screens using Core Java.
+* Worked on customization and enhancement of Oracle FLEXCUBE banking applications.
+* Gained hands-on experience with WebLogic application servers.
+* Created JAR packages and performed manual application deployments.
+* Worked on client-side development, application integration, and delivery activities.
+* Gained experience in enterprise banking workflows and deployment processes.
+
+Technologies: Core Java, Oracle FLEXCUBE, WebLogic, SOAP/XML, REST APIs, JAR Deployment.
+
+---
+
+🚀 Projects
+
+🔹 Real-Time Agile Project Management Platform
+
+* Built using Spring Boot & React.
+* Implemented real-time updates using WebSocket.
+* Designed 15+ REST APIs.
+* Implemented Role-Based Access Control (RBAC).
+* Improved query performance by 40% using indexing.
 
 🔗 https://github.com/Vinaykajla/Realtime-Collab-Tool
 
 ---
 
-## 🧠 DSA & Problem Solving
+🧠 DSA & Problem Solving
 
-* Solved 1000+ DSA problems
-* Strong in Data Structures and Algorithms
-* Focused on improving problem-solving and system design skills
+* Solved 1000+ DSA problems.
+* Strong foundation in Data Structures and Algorithms.
+* Interested in System Design, Distributed Systems, and Backend Architecture.
+* Continuously improving problem-solving and engineering skills.
 
 ---
 
-## 📫 Connect with Me
+📫 Connect with Me
 
 * 💼 LinkedIn: https://linkedin.com/in/vinaykajla
 * 💻 GitHub: https://github.com/Vinaykajla
 
 ---
 
-⭐ Always open to learning, building scalable systems, and collaborating on impactful projects.
+⭐ Always open to learning, building scalable systems, and collaborating on impactful engineering projects.
